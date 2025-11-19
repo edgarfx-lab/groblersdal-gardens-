@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Replace `https://www.example.com` with your actual site URL when deploying -->
+  <url>
+    <loc>https://www.example.com/index.html</loc>
+  </url>
+  <url>
+    <loc>https://www.example.com/about.html</loc>
+  </url>
+  <url>
+    <loc>https://www.example.com/projects.html</loc>
+  </url>
+  <url>
+    <loc>https://www.example.com/volunteer.html</loc>
+  </url>
+  <url>
+    <loc>https://www.example.com/donations.html</loc>
+  </url>
+  <url>
+    <loc>https://www.example.com/events.html</loc>
+  </url>
+  <url>
+    <loc>https://www.example.com/blog.html</loc>
+  </url>
+  <url>
+    <loc>https://www.example.com/contact.html</loc>
+  </url>
+</urlset>

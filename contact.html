@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Community Aid</title>
+  <meta name="description" content="Get in touch with Community Aid. Visit our office or send a message.">
+  <meta name="keywords" content="community, charity, volunteer, donations, projects">
+  <link rel="canonical" href="https://your-domain.com/contact.html">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="site-body">
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="volunteer.html">Volunteer</a>
+      <a href="donations.html">Donations</a>
+      <a href="events.html">Events</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Premium hero (floating glass card) -->
+    <section class="hero container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1 class="page-title">Get In Touch</h1>
+          <p class="page-sub">We’d love to hear from you. Reach out, ask a question, or visit us in Johannesburg.</p>
+        </div>
+        <div class="hero-card glass-card floating">
+          <div class="hero-card-row">
+            <div>
+              <strong class="muted">Support</strong>
+              <p class="muted">help@communityaid.org</p>
+            </div>
+            <div>
+              <strong class="muted">Phone</strong>
+              <p class="muted">+27 (11) 123 4567</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact + Map two-column section -->
+    <section class="contact-wrapper container">
+      <h2 class="section-title">Contact & Visit</h2>
+      <p class="section-lead">Send us a message or drop by our head office. We welcome volunteers and visitors.</p>
+
+      <div class="contact-grid">
+        <!-- Contact Form Card -->
+        <div class="contact-card glass-card">
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">Full name</label>
+              <input id="name" name="name" required type="text" placeholder="Your full name" autocomplete="name">
+            </div>
+
+            <div class="form-row two-col">
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" required type="email" placeholder="you@example.com" autocomplete="email">
+              </div>
+              <div>
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="+27 7x xxx xxxx" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" required type="text" placeholder="Subject">
+            </div>
+
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required rows="6" placeholder="Write your message..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-main">Send Message</button>
+              <button type="reset" class="btn-secondary">Reset</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Map Card -->
+        <aside class="map-card glass-card">
+          <h3 class="map-title">Find Us</h3>
+          <p class="map-sub">Our offices are open to visitors Monday–Friday.</p>
+          <div id="map" class="map-box" role="region" aria-label="Map showing office location"></div>
+
+          <div class="location-info">
+            <h4>📍 Head Office</h4>
+            <p>123 Community Street<br>Johannesburg, South Africa</p>
+            <a href="https://maps.google.com/?q=Johannesburg" class="btn-secondary" target="_blank" rel="noopener">Open in Google Maps</a>
+          </div>
+        </aside>
+      </div>
+
+      <p class="muted footer-note">© <span id="copyright"></span> Community Aid</p>
+    </section>
+  </main>
+
+  <!-- Google Maps API (replace YOUR_GOOGLE_MAPS_KEY) -->
+  <script async src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_KEY&callback=initMap"></script>
+  <script src="js/main.js"></script>
+
+  <footer>
+    <p>Contact: info@groblersdalfoodgarden.org | WhatsApp: +27 60 123 4567</p>
+    <p>
+      <a href="#" aria-label="Facebook" style="color:#fff;">Facebook</a> |
+      <a href="#" aria-label="Instagram" style="color:#fff;">Instagram</a>
+    </p>
+    <p>&copy; 2025 Groblersdal Community Food Garden</p>
+  </footer>
+</body>
+</html>

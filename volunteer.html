@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volunteer - Groblersdal Community Food Garden</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="volunteer.html">Volunteer</a>
+      <a href="donations.html">Donations</a>
+      <a href="events.html">Events</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section aria-labelledby="signup">
+      <h1 id="signup">Volunteer Sign-Up</h1>
+      <form aria-label="Volunteer sign-up form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required>
+        <label for="interest">Area of Interest:</label>
+        <select id="interest" name="interest" required>
+          <option value="gardening">Gardening</option>
+          <option value="education">Education</option>
+          <option value="outreach">Community Outreach</option>
+          <option value="events">Events</option>
+        </select>
+        <button type="submit">Sign Up</button>
+      </form>
+    </section>
+    <section aria-labelledby="volunteers">
+      <h2 id="volunteers">Our Volunteers</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
+        <div class="card">
+          
+          <h3>Volunteer in Action</h3>
+        </div>
+        <div class="card">
+          
+          <h3>Education Volunteer</h3>
+        </div>
+        <div class="card">
+          >
+          <h3>Community Team</h3>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Contact: info@groblersdalfoodgarden.org | WhatsApp: +27 60 123 4567</p>
+    <p>
+      <a href="#" aria-label="Facebook" style="color:#fff;">Facebook</a> |
+      <a href="#" aria-label="Instagram" style="color:#fff;">Instagram</a>
+    </p>
+    <p>&copy; 2025 Groblersdal Community Food Garden</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

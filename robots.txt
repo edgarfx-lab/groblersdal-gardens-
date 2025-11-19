@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+Sitemap: /sitemap.xml
+
+# Note: replace the sitemap URL with your full site URL if hosted under a domain.
